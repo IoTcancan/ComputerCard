@@ -2,7 +2,12 @@
 
 [简体中文](README.md) · English
 
-ComputerCard is a portable Windows x64 application for keeping an inventory of PCs. Collect hardware details from the current machine or enter them by hand. Each card holds the CPU, motherboard, memory, graphics, storage, network adapters, and notes. The application version is **1.5.2** and the build number is **8** (Build 0008).
+ComputerCard is a portable Windows x64 tool for PC inventories and repair handoffs. Select **读取本机** to fill a card with the CPU, motherboard, memory, graphics, storage, and network adapters in the current PC. You can also enter a card by hand and keep its purpose, fault symptoms, or upgrade history alongside the specifications.
+
+- **Take the inventory with you.** The portable ZIP is under 1 MB (990,975 bytes). Extract it and run the app. On first launch with an empty inventory, the files in the portable folder totaled about 1.38 MB, including the database and log. Close the app and copy the folder to a USB drive to take both the program and its records with you.
+- **Hand over just what’s needed.** If a colleague asks which memory module is installed, copy the memory row. For a full parts list, copy the configuration from the card preview. To share a group of machines, export the current search results to CSV or JSON.
+
+[Download the Windows x64 portable edition · Version 1.5.2 · Build 8 (0008)](https://github.com/IoTcancan/ComputerCard/releases/tag/v1.5.2)
 
 ## Getting started
 
