@@ -4,7 +4,7 @@
 
 ComputerCard keeps a local PC inventory on Windows x64 for equipment audits, repair records, and handoffs. Each PC has a card. Hardware details can be collected from the current machine or entered by hand. You can copy one component’s specifications or export the current search results to CSV or JSON.
 
-The Build 0008 portable ZIP is 990,975 bytes. On first launch with an empty inventory, the files in the application folder totaled 1,382,905 bytes, including the database, log, and instance lock. Subsequent disk usage depends on the records, logs, and backups retained.
+The Build 0008 portable ZIP is about **0.99 MB** (990,975 bytes, or about 0.95 MiB). The extracted files total about **1.36 MB**. On first launch with an empty inventory, the files in the portable folder totaled about **1.38 MB**, including the database and runtime log. The folder grows as you add cards and retain backups.
 
 [Download the Windows x64 portable edition · Version 1.5.2 · Build 8 (0008)](https://github.com/IoTcancan/ComputerCard/releases/tag/v1.5.2)
 
