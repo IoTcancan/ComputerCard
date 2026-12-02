@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · English
 
-ComputerCard is a portable Windows x64 application for keeping an inventory of PCs. Collect hardware details from the current machine or enter them by hand. Each card holds the CPU, motherboard, memory, graphics, storage, network adapters, and notes. This source tree corresponds to **1.5.2 (Build 0008)**.
+ComputerCard is a portable Windows x64 application for keeping an inventory of PCs. Collect hardware details from the current machine or enter them by hand. Each card holds the CPU, motherboard, memory, graphics, storage, network adapters, and notes. The application version is **1.5.2** and the build number is **8** (Build 0008).
 
 ## Getting started
 
