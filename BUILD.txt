@@ -1,0 +1,5 @@
+ComputerCard 1.5.2 (Build 0008) x64 源码
+
+使用 Windows x64 MSVC 和 Windows SDK 构建。请在 x64 Native Tools 环境中使用 PowerShell 7 执行 ./build.ps1，默认输出为 dist/ComputerCard.exe。SQLite 源码已随包附带。
+
+正式版构建保持 CC_DIAGNOSTICS 未定义。此变量用于启用开发诊断构建。

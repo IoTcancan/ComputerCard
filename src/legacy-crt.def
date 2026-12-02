@@ -1,0 +1,26 @@
+; Legacy functions available in the operating system MSVCRT, without a VC redistributable.
+LIBRARY msvcrt.dll
+EXPORTS
+    memcmp
+    memcpy
+    memmove
+    memset
+    memchr
+    strlen
+    strcmp
+    strncmp
+    strstr
+    strchr
+    strrchr
+    strcspn
+    strspn
+    qsort
+    malloc
+    free
+    realloc
+    _msize
+    _isnan
+    _stricmp
+    _wcsicmp
+    fabs
+    __C_specific_handler

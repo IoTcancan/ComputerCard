@@ -1,0 +1,24 @@
+/build/
+/dist/
+/data/
+*.obj
+*.res
+*.pdb
+*.ilk
+
+# Local project history, prototypes, and development records
+/archive/
+/docs/
+/prototype/
+/samples/
+/MEMORY.md
+
+# Per-machine data and signing credentials
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.log
+*.pfx
+*.key
+签名.txt

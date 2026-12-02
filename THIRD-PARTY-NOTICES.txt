@@ -1,0 +1,22 @@
+SQLite 3.53.4
+Source: https://sqlite.org/2026/sqlite-amalgamation-3530400.zip
+Archive SHA-256: 1E71DDF93849C6A6ECF58B827C0692073D2DD7EE40196158068F7B29F422E87D
+Files: vendor/sqlite/sqlite3.c and sqlite3.h
+SQLite source is in the public domain; see the source-file headers.
+Compiled into ComputerCard.exe; no external sqlite DLL required.
+
+7-Zip source was studied as an architectural reference only.
+No 7-Zip code, images, icons or bitmap resources are distributed in this application.
+Application logo: supplied logo.svg, packaged as a native Windows icon.
+Toolbar glyphs are drawn by the application.
+Text uses Windows system fonts.
+
+Hardware collection references (read-only study, no source/library/driver copied):
+- Local info/nwinfo-1.6.7: top-level LICENSE is Unlicense, not MIT.
+  Its third-party subprojects have separate licenses and are not bundled here.
+- Local info/hwinfo-main: MIT, Copyright (c) 2022 Leon Freist.
+ComputerCard collectors are independently implemented against Windows APIs,
+CPUID and SMBIOS field formats. No CPU-Z code or "same as CPU-Z" claim.
+No NWinfo, hwinfo, LibreHardwareMonitor, WinRing0 or SMBus driver runtime dependency.
+The app uses SetupAPI PnP metadata for GPU/network labels; those labels are not
+claimed to be uncached or tamper-proof. No driver is installed by this app.
