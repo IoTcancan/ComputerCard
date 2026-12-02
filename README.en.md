@@ -2,10 +2,9 @@
 
 [简体中文](README.md) · English
 
-ComputerCard is a portable Windows x64 tool for PC inventories and repair handoffs. Select **读取本机** to fill a card with the CPU, motherboard, memory, graphics, storage, and network adapters in the current PC. You can also enter a card by hand and keep its purpose, fault symptoms, or upgrade history alongside the specifications.
+ComputerCard keeps a local PC inventory on Windows x64 for equipment audits, repair records, and handoffs. Each PC has a card. Hardware details can be collected from the current machine or entered by hand. You can copy one component’s specifications or export the current search results to CSV or JSON.
 
-- **Take the inventory with you.** The portable ZIP is under 1 MB (990,975 bytes). Extract it and run the app. On first launch with an empty inventory, the files in the portable folder totaled about 1.38 MB, including the database and log. Close the app and copy the folder to a USB drive to take both the program and its records with you.
-- **Hand over just what’s needed.** If a colleague asks which memory module is installed, copy the memory row. For a full parts list, copy the configuration from the card preview. To share a group of machines, export the current search results to CSV or JSON.
+The Build 0008 portable ZIP is 990,975 bytes. On first launch with an empty inventory, the files in the application folder totaled 1,382,905 bytes, including the database, log, and instance lock. Subsequent disk usage depends on the records, logs, and backups retained.
 
 [Download the Windows x64 portable edition · Version 1.5.2 · Build 8 (0008)](https://github.com/IoTcancan/ComputerCard/releases/tag/v1.5.2)
 
@@ -33,6 +32,14 @@ Extract the portable ZIP to a writable folder and run `ComputerCard.exe`. On fir
 ![Dark cover preview with hardware specifications and an editable year](screenshots/cover-preview.png)
 
 </details>
+
+## Implementation
+
+- **Desktop UI.** The main application uses C and a Win32 message loop. Edit fields, the toolbar, and lists use Windows controls. The inventory list supplies display data on demand through `LVS_OWNERDATA`. A C++ module draws elements such as icons with the system Direct2D library. See the [main window](src/app.c) and [drawing code](src/ui_paint.cpp).
+- **Hardware collection.** CPUID supplies processor identification and SMBIOS supplies firmware-reported hardware details. Display and network adapter names come from Windows Plug and Play device properties. Disk details are queried through storage device interfaces. Field coverage depends on what the firmware and drivers expose. See the [collector](src/hardware.c), [SMBIOS parser](src/hardware_smbios.c), and [device enumeration](src/hardware_devices.c).
+- **Storage.** SQLite is compiled into the executable. A database worker processes queries, saves, imports, and exports in sequence and notifies the UI through window messages. Card saves use transactions. Imports start with a database backup. A large import delays database tasks queued behind it. See the [worker queue](src/worker.c) and [storage implementation](src/store.c).
+
+**Search behavior at scale.** Search applies substring matching across names, hardware fields, and notes, then loads every field of every matching card into memory. The virtual list reduces the row data held by the control, but the result set still grows with the number of matches. Search latency and process memory are separate considerations when assessing a large inventory.
 
 ## Build from source
 
