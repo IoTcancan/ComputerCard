@@ -12,6 +12,23 @@ ComputerCard 是一款 Windows x64 便携工具，用于整理电脑配置。你
 - **预览与复制**　“预览名片”放大显示配置和备注，可复制配置文本。“预览名片 2”提供带年份的深色封面。
 - **交换与备份**　在“数据管理”菜单中导入或导出 CSV、JSON，或备份、恢复数据库。导出范围为当前搜索结果，清空搜索即可导出全部。导入会先备份数据库，再追加记录。
 
+## 软件界面
+
+![主窗口：左侧选择名片，右侧查看硬件和备注](screenshots/card-details.png)
+
+<details>
+<summary>查看空库、新增名片和两种预览</summary>
+
+![首次启动：空名片列表与可用的新增按钮](screenshots/empty-library.png)
+
+![新增电脑名片：手动输入配置或读取本机硬件](screenshots/new-card.png)
+
+![预览名片：按类别展示硬件，下方显示备注](screenshots/card-preview.png)
+
+![预览名片 2：带可设置年份的深色配置封面](screenshots/cover-preview.png)
+
+</details>
+
 ## 从源码构建
 
 在 Windows 上安装 Visual Studio 的“使用 C++ 的桌面开发”工作负载、Windows SDK 和 PowerShell 7。在仓库根目录运行：

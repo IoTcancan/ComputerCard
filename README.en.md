@@ -12,6 +12,23 @@ Extract the portable ZIP to a writable folder and run `ComputerCard.exe`. On fir
 - **Preview and copy.** Choose **预览名片** to see a large view of the configuration and notes, or copy the configuration as text. **预览名片 2** opens a dark cover layout with an editable year.
 - **Exchange and back up data.** Use **数据管理** to import or export CSV and JSON, or to back up and restore the database. Exports include the current search results. Clear the search to export all cards. Imports back up the database before appending records.
 
+## Screenshots
+
+![Main window with a selected PC, its hardware details, and notes](screenshots/card-details.png)
+
+<details>
+<summary>View the empty library, new card form, and both previews</summary>
+
+![Empty library on first launch, with the Add button available](screenshots/empty-library.png)
+
+![New card form with hardware fields and a button to collect this PC’s details](screenshots/new-card.png)
+
+![Standard card preview with grouped hardware and notes](screenshots/card-preview.png)
+
+![Dark cover preview with hardware specifications and an editable year](screenshots/cover-preview.png)
+
+</details>
+
 ## Build from source
 
 On Windows, install the Visual Studio **Desktop development with C++** workload, a Windows SDK, and PowerShell 7. From the repository root, run:
